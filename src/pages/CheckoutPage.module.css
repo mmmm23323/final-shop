@@ -1,0 +1,81 @@
+.checkout { 
+    max-width: 600px;
+     margin: 0 auto; 
+    }
+
+.checkout h1 { 
+    margin-bottom: 2rem; 
+}
+
+.form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 1.5rem; 
+    background: var(--bg-card); 
+    padding: 2rem; 
+    border-radius: var(--radius); 
+    box-shadow: var(--shadow); 
+}
+
+.field { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 0.5rem; 
+}
+
+.field label { 
+    font-weight: 600; 
+}
+
+.field input, .field textarea { 
+    padding: 0.8rem;
+    border: 1px solid var(--border); 
+    border-radius: 8px; 
+    outline: none; 
+    transition: border-color 0.2s;
+}
+
+.field input:focus, .field textarea:focus { 
+    border-color: var(--accent); 
+}
+
+.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { 
+    border-color: var(--danger); 
+    background: #fef2f2; 
+}
+
+.error { 
+    color: var(--danger); 
+    font-size: 0.85rem; 
+    font-weight: 500; 
+}
+
+.counter { 
+    text-align: right; 
+    font-size: 0.8rem; 
+    color: var(--text-muted); 
+}
+
+.submitBtn { 
+    padding: 1rem; 
+    background: var(--accent); 
+    color: white; 
+    border: none; 
+    border-radius: 8px; 
+    font-size: 1.1rem; 
+    font-weight: 600; 
+    margin-top: 1rem; 
+    transition: background 0.2s; 
+}
+
+.submitBtn:hover { 
+    background: var(--accent-hover); 
+}
+
+.success { 
+    text-align: center; 
+    padding: 4rem; 
+    color: #16a34a; 
+    background: var(--bg-card); 
+    border-radius: var(--radius); 
+}
