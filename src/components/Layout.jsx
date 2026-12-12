@@ -14,8 +14,13 @@ export default function Layout() {
           <Link to="/" className={styles.logo}>🛍️ TechShop</Link>
           <nav className={styles.nav}>
             <NavLink to="/" className={({isActive}) => isActive ? styles.active : ''}>Каталог</NavLink>
-            <NavLink to="/cart" className={({isActive}) => isActive ? styles.active : ''}>
-              🛒 Корзина {totalItems > 0 && <span className={styles.cartBadge}>{totalItems}</span>}
+          
+            <NavLink 
+              to="/cart" 
+              className={({isActive}) => `${styles.cartLink} ${isActive ? styles.active : ''}`}
+            >
+              <span>🛒 Корзина</span>
+              {totalItems > 0 && <span className={styles.cartBadge}>{totalItems}</span>}
             </NavLink>
           </nav>
         </div>
