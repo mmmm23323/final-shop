@@ -1,16 +1,28 @@
-# React + Vite
+# Итоговый проект: Интернет-магазин 
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Описание проекта
+Одностраничное приложение (SPA) на React, представляющее собой витрину интернет-магазина. 
+Реализован каталог товаров с живым поиском, фильтрацией по категориям и цене, а также корзина с сохранением в localStorage и оформлением заказа.
 
-Currently, two official plugins are available:
+## Технологический стек
+- React 19
+- Vite
+- React Router DOM (маршрутизация)
+- Context API (управление состоянием корзины)
+- CSS Modules (стилизация компонентов)
+- Fetch API с AbortController (загрузка данных)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Как запустить проект
+1. Установите зависимости:
+   npm install
+2. Запустите dev-сервер:
+   npm run dev
+3. Откройте в браузере: http://localhost:5173/
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Реализованный функционал
+- Каталог товаров с живым поиском (useDebounce) и фильтрами.
+- Страница товара с динамическим маршрутом (/product/:id).
+- Корзина с добавлением, удалением и изменением количества товаров.
+- Расчет скидки и НДС в корзине (useMemo).
+- Форма оформления заказа с валидацией и атрибутами доступности (a11y).
+- Страница 404 для несуществующих маршрутов.
